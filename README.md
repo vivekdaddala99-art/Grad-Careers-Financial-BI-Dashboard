@@ -1,2 +1,8 @@
-# Grad-Careers-Financial-BI-Dashboard
-Power BI Dashboard analyzing Financial health of Grad Careers
+# Graduate Careers BI Dashboard
+Tool:Power BI |Skills:Data Cleaning, DAX, Data Visualization
+
+
+### 🌐 Dashboard Link
+[View Interactive Dashboard on Power BI Service](https://app.powerbi.com/...)
+
+
