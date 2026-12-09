@@ -1,5 +1,8 @@
-# Grad Careers BI Dashboard
-Financial Performance Dashboard
+# Grad Careers Financial Dashboard
+
+![Financial dashboard overview page](finance-overview.png)
+
+One-line summary of what the dashboard shows and who used it.
 Objective: To provide executive-level visibility into revenue streams, expense management, and budget variance across multiple Australian regions.
 
 Key Insights Delivered:
